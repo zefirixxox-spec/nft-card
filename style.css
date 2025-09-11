@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+hr {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.outfit {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* .outfit-300{
+    font-weight: 300;
+}
+.outfit-600{
+    font-weight: 600;
+} */
+.outfit-light {
+    font-weight: 300;
+}
+
+.outfit-semibold {
+    font-weight: 600;
+}
+
+body {
+    color: white;
+}
+
+section {
+    background-color: #0D192C;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+article {
+    background: #15263F;
+    box-shadow: 0px 25px 50px rgba(0, 0, 0, 0.09);
+    border-radius: 15px;
+    /* w350+h596 */
+    width: 350px;
+    height: 596px;
+    /* padding: 24px 24px 32px 24px; */
+    padding: 24px 24px 32px;
+    /* box-sizing: content-box; */
+    /* box-sizing: border-box; */
+}
+
+/* img {
+    width: 100%;
+    border-radius: 8px;
+} */
+div.hero {
+    background-image: url(./images/image-equilibrium.jpg);
+    width: 302px;
+    height: 302px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    border-radius: 8px;
+    display: block;
+}
+
+.hero-hover {
+    background-color: rgba(0, 255, 247, 0.5);
+    margin: 0;
+    height: inherit;
+    opacity: 0;
+    /* border-radius: 8px; */
+    border-radius: inherit;
+    background-image: url(./images/icon-view.svg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    transition: opacity 0.5s ease-in;
+}
+
+div.hero:hover .hero-hover {
+    opacity: 1;
+}
+
+h3 {
+    margin-bottom: 16px;
+    /* margin-top: 24px; */
+    /* margin-block-end: 16px; */
+    font-size: 22px;
+    line-height: 28px;
+
+}
+
+a {
+    transition: color 0.5s cubic-bezier(1, -0.03, 0.44, 1);
+}
+
+a:hover {
+    color: #00FFF8;
+}
+
+p.outfit-light {
+    margin-bottom: 24px;
+    font-size: 18px;
+    line-height: 26px;
+    color: #8BACD9;
+}
+
+div {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+div span:first-child {
+    font-size: 16px;
+    line-height: 20px;
+    color: #00FFF8;
+    background-image: url(./images/icon-ethereum.svg);
+    background-repeat: no-repeat;
+    padding-left: 17px;
+    background-position: left center;
+}
+
+div span:last-child {
+    font-size: 16px;
+    line-height: 20px;
+    color: #8BACD9;
+    background-image: url(./images/icon-clock.svg);
+    background-repeat: no-repeat;
+    /* border: 1px solid red; */
+    padding-left: 24px;
+    background-position: left center;
+}
+
+hr {
+    margin-bottom: 16px;
+    border-color: #2E405A;
+    border-style: solid;
+}
+
+/* BOX SIZING */
+p {
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+
+}
+
+p.author {
+    background-image: url(./images/image-avatar.png);
+    background-repeat: no-repeat;
+    background-size: 33px 33px;
+    line-height: 33px;
+    padding-left: 50px;
+}
+
+p span {
+    /* font-size: 16px;
+line-height: 20px; */
+    color: #8BACD9;
+}
+
+/* img:hover{
+    background-color: #00FFF8;
+} */
+
+@media(max-width:500px) {
+
+    /* це особлива частина css яка активується тільки коли ширина view port-а браузера буде 500px або менше*/
+    article {
+        width: 327px;
+        height: 543px;
+        padding: 24px 24px 24px;
+    }
+
+    div.hero {
+        width: 100%;
+        height: 278px;
+
+    }
+
+    h3 {
+        margin-bottom: 12px;
+    }
+
+    p.outfit-light {
+        margin-bottom: 16px;
+    }
+
+    div span:first-child {
+        font-size: 15px;
+
+    }
+
+    div span:last-child {
+        font-size: 15px;
+    }
+
+    div {
+        margin-bottom: 16px;
+    }
+
+    p.span {
+        font-size: 15px;
+    }
+
+    p.author {
+        font-size: 15px;
+    }
+}
+
+/* @media print{
+    section{
+         background-color: #ff0000;
+    }
+} */
